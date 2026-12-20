@@ -9,41 +9,22 @@
 
 </div>
 
-## About
+<img src="assets/about.svg" alt="About: CS senior at Texas A&M University at Galveston. I build software at the point where engineering meets design. 1,300+ Chrome extension installs, 5.0 store rating, graduating May 2027." width="100%"/>
 
-CS senior at **Texas A&M University at Galveston** (Software Engineering concentration). I like building things at the point where engineering meets design: fast, polished, and fun to use. I also teach: I TA SQL and tutor pre-calculus.
+<img src="assets/h-work.svg" alt="Featured work" width="100%"/>
 
-- Built and published a Chrome extension with **1,300+ installs and a 5.0 rating**
-- Co-built **Lumen** at the Meta Global AI Developer Hackathon, an app that helps blind and low-vision users find things they put down
-- Built a heads-up poker bot for TAMU Datathon 2026 using Monte Carlo equity
-- My [portfolio](https://syed-kazmi.vercel.app) is a three.js particle site, since GitHub READMEs can't run 3D
+<a href="https://github.com/AiWithAmman/refactored-vision"><img src="assets/card-lumen.svg" alt="Lumen: voice and camera app that helps blind and low-vision users find things they put down" width="49%"/></a>
+<a href="https://github.com/AiWithAmman/Clean-Search-Pro"><img src="assets/card-clean-search-pro.svg" alt="Clean Search Pro: Chrome extension that blocks ads and AI overviews in search" width="49%"/></a>
+<a href="https://github.com/AiWithAmman/rarebit"><img src="assets/card-rarebit.svg" alt="Rarebit: daily trivia game where the rarer your answer, the deeper you dig" width="49%"/></a>
+<a href="https://github.com/AiWithAmman/Syed-kazmi"><img src="assets/card-portfolio.svg" alt="Portfolio: personal site made of particles, built with three.js" width="49%"/></a>
+<a href="https://github.com/AiWithAmman/heads-up-bundle-main"><img src="assets/card-poker-bot.svg" alt="Poker Bot: Short Deck PLO5 bot using Monte Carlo equity" width="49%"/></a>
+<a href="https://github.com/AiWithAmman/camacho-auto-demo"><img src="assets/card-camacho-auto.svg" alt="Camacho Auto: unofficial 3D website concept built with three.js" width="49%"/></a>
 
-## Featured projects
+<img src="assets/h-stack.svg" alt="Stack" width="100%"/>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Lumen**](https://github.com/AiWithAmman/refactored-vision) | Voice + camera app that remembers where objects were left and guides the user's hand to them | Python, FastAPI, SAM 3.1 |
-| [**Clean Search Pro**](https://github.com/AiWithAmman/Clean-Search-Pro) | Manifest V3 Chrome extension that blocks ads and AI overviews in search | JavaScript, MV3 |
-| [**Rarebit**](https://github.com/AiWithAmman/rarebit) | Daily trivia game where the rarer your answer, the deeper you dig | JavaScript |
-| [**Portfolio**](https://github.com/AiWithAmman/Syed-kazmi) | Interactive particle-based personal site | three.js, JavaScript |
-| [**Poker Bot**](https://github.com/AiWithAmman/heads-up-bundle-main) | Short Deck PLO5 bot choosing actions by expected value | Python, NumPy, FastAPI |
-| [**Camacho Auto (concept)**](https://github.com/AiWithAmman/camacho-auto-demo) | Unofficial 3D website concept for a local auto shop | three.js |
+<img src="assets/stack.svg" alt="Languages: Python, JavaScript, TypeScript, C++, SQL, HTML/CSS. Frameworks: FastAPI, NumPy, three.js, Chrome MV3. Tools: Git, Linux, Figma, Jira." width="100%"/>
 
-## Tech
-
-![Python](https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599c?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479a1?style=flat-square&logo=mysql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![three.js](https://img.shields.io/badge/-three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![HTML/CSS](https://img.shields.io/badge/-HTML%2FCSS-e34f26?style=flat-square&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-f05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-fcc624?style=flat-square&logo=linux&logoColor=black)
-![Figma](https://img.shields.io/badge/-Figma-f24e1e?style=flat-square&logo=figma&logoColor=white)
-
-## GitHub stats
+<img src="assets/h-stats.svg" alt="GitHub stats" width="100%"/>
 
 <div align="center">
 
