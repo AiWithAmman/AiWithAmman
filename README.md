@@ -1,9 +1,6 @@
 <div align="center">
 
-<img src="hero.svg" alt="Syed Kazmi, Software Engineer" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-syed--kazmi.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://syed-kazmi.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-syedkazmi--f1-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syedkazmi-f1)
 
 **Open to new-grad software engineering roles (graduating May 2027)**
 
