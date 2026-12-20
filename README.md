@@ -6,7 +6,7 @@
 
 </div>
 
-<img src="assets/terminal.svg?v=3" alt="Terminal output. About: CS senior at Texas A&M University at Galveston (Software Engineering), graduating May 2027, open to new-grad software roles. Built a Chrome extension with 1,300+ installs and a 5.0 rating. TA for SQL and pre-calculus tutor. Projects: Lumen, Clean Search Pro, Rarebit, Portfolio, Poker Bot, Camacho Auto. Stack: Python, JavaScript, TypeScript, C++, SQL, HTML/CSS, FastAPI, NumPy, three.js, Chrome MV3, Git, Linux, Figma, Jira." width="100%"/>
+<img src="assets/terminal.svg?v=3" alt="Terminal output. About: CS senior at Texas A&M University at Galveston (Software Engineering), graduating May 2027, open to new-grad software roles. Built a Chrome extension with 1,300+ installs and a 5.0 rating. TA for SQL and Pre-Calculus/Calculus tutor. Projects: Lumen, Clean Search Pro, Rarebit, Portfolio, Poker Bot, Camacho Auto. Stack: Python, JavaScript, TypeScript, C++, SQL, HTML/CSS, FastAPI, NumPy, three.js, Chrome MV3, Git, Linux, Figma, Jira." width="100%"/>
 
 <p align="center">
 <b>open:</b>
